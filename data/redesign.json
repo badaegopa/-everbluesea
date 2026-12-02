@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-01T18:44+09:00",
+  "_updated": "2026-12-03T01:34+09:00",
   "_design": {
     "eta_inputs": {
       "①순이동률": "건수/인구×100(%)",
@@ -35,7 +35,7 @@
     },
     "31140": {
       "name": "남구",
-      "net_migration_rate": -0.01,
+      "net_migration_rate": -0.011,
       "fiscal_independence": 30.9,
       "vacancy_rate": 6.99
     },
@@ -60,31 +60,31 @@
   },
   "raw": {
     "31110": {
-      "pop": 202377,
+      "pop": 202197,
       "net_migration_1p": 59.0,
       "vacant_houses": 6821.0,
       "total_houses": 75491.0
     },
     "31140": {
-      "pop": 304801,
+      "pop": 304549,
       "net_migration_1p": -32.0,
       "vacant_houses": 7863.0,
       "total_houses": 112435.0
     },
     "31170": {
-      "pop": 147258,
+      "pop": 147099,
       "net_migration_1p": -70.0,
       "vacant_houses": 4075.0,
       "total_houses": 56931.0
     },
     "31200": {
-      "pop": 213194,
+      "pop": 212985,
       "net_migration_1p": -92.0,
       "vacant_houses": 4845.0,
       "total_houses": 81027.0
     },
     "31710": {
-      "pop": 218258,
+      "pop": 218964,
       "net_migration_1p": -25.0,
       "vacant_houses": 9426.0,
       "total_houses": 88773.0
