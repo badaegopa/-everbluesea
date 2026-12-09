@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-08T15:58+09:00",
+  "_updated": "2026-12-09T14:16+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "9zNF_API_0704_1796713124395",
+      "trId": "EeAE_API_0704_1796793457953",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-08T15:58+09:00",
+    "_updated": "2026-12-09T14:17+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,46 +32001,46 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 3.0,
-      "pm10": 6.0,
-      "cai": 41,
+      "pm25": null,
+      "pm10": 1.0,
+      "cai": null,
       "station": "성남동",
-      "measured_at": "2026-12-08 15:00"
+      "measured_at": "2026-12-09 14:00"
     },
     "namgu": {
-      "pm25": 3.0,
-      "pm10": 8.0,
-      "cai": 35,
+      "pm25": 1.0,
+      "pm10": 5.0,
+      "cai": 57,
       "station": "삼산동",
-      "measured_at": "2026-12-08 15:00"
+      "measured_at": "2026-12-09 14:00"
     },
     "donggu": {
-      "pm25": 5.0,
-      "pm10": 6.0,
-      "cai": null,
+      "pm25": 7.0,
+      "pm10": 8.0,
+      "cai": 55,
       "station": "전하동",
-      "measured_at": "2026-12-08 15:00"
+      "measured_at": "2026-12-09 14:00"
     },
     "bukgu": {
-      "pm25": 4.0,
-      "pm10": 12.0,
-      "cai": 37,
+      "pm25": 1.0,
+      "pm10": 6.0,
+      "cai": 60,
       "station": "농소동",
-      "measured_at": "2026-12-08 15:00"
+      "measured_at": "2026-12-09 14:00"
     },
     "ulju": {
-      "pm25": 5.0,
-      "pm10": 6.0,
-      "cai": 38,
+      "pm25": 8.0,
+      "pm10": 9.0,
+      "cai": 57,
       "station": "삼남읍",
-      "measured_at": "2026-12-08 15:00"
+      "measured_at": "2026-12-09 14:00"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 521.9,
-      "trade_count": 302,
-      "sampled": 302,
+      "avg_price_per_sqm": 520.1,
+      "trade_count": 310,
+      "sampled": 310,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 556.3,
-      "trade_count": 540,
-      "sampled": 540,
+      "avg_price_per_sqm": 554.2,
+      "trade_count": 545,
+      "sampled": 545,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 319.2,
-      "trade_count": 236,
-      "sampled": 236,
+      "avg_price_per_sqm": 322.1,
+      "trade_count": 224,
+      "sampled": 224,
       "period_months": [
         "202612",
         "202611",
@@ -32069,8 +32069,8 @@
     },
     "bukgu": {
       "avg_price_per_sqm": 379.1,
-      "trade_count": 432,
-      "sampled": 432,
+      "trade_count": 435,
+      "sampled": 435,
       "period_months": [
         "202612",
         "202611",
@@ -32078,9 +32078,9 @@
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 341.5,
-      "trade_count": 345,
-      "sampled": 345,
+      "avg_price_per_sqm": 341.8,
+      "trade_count": 348,
+      "sampled": 348,
       "period_months": [
         "202612",
         "202611",
@@ -32089,10 +32089,10 @@
     }
   },
   "bus_info": {
-    "total_routes": 527,
-    "total_stations": 3635,
+    "total_routes": null,
+    "total_stations": null,
     "city_code": "26",
-    "measured_at": "2026-12-08"
+    "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
   },
   "gold_price": {
     "clpr": null,
@@ -32112,7 +32112,7 @@
     "base_rate": 3.25,
     "usd_krw": 1341.1,
     "cny_krw": 201.24,
-    "bond_3yr": null,
+    "bond_3yr": 3.674,
     "bond_10yr": 3.841,
     "measured_at": "20261130"
   },
@@ -32290,7 +32290,8 @@
     },
     "prod_by_industry": {
       "label": "업종별 생산실적",
-      "error": "code=01 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     },
     "export_by_industry": {
@@ -1715340,6 +1715341,6 @@
         }
       }
     },
-    "computed_at": "2026-12-08 16:02 KST"
+    "computed_at": "2026-12-09 14:21 KST"
   }
 }
