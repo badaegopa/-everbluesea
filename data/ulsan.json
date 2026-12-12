@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-11T19:46+09:00",
+  "_updated": "2026-12-12T19:52+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "care_API_0704_1796985987603",
+      "trId": "Z0Ep_API_0704_1797072831329",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-11T19:46+09:00",
+    "_updated": "2026-12-12T19:53+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,46 +32001,46 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 9.0,
-      "pm10": 14.0,
-      "cai": 38,
+      "pm25": 12.0,
+      "pm10": 17.0,
+      "cai": 54,
       "station": "성남동",
-      "measured_at": "2026-12-11 19:00"
+      "measured_at": "2026-12-12 19:00"
     },
     "namgu": {
-      "pm25": 15.0,
-      "pm10": 16.0,
-      "cai": 43,
+      "pm25": 13.0,
+      "pm10": 25.0,
+      "cai": 66,
       "station": "삼산동",
-      "measured_at": "2026-12-11 19:00"
+      "measured_at": "2026-12-12 19:00"
     },
     "donggu": {
-      "pm25": 9.0,
+      "pm25": 8.0,
       "pm10": 16.0,
-      "cai": 48,
+      "cai": 51,
       "station": "전하동",
-      "measured_at": "2026-12-11 19:00"
+      "measured_at": "2026-12-12 19:00"
     },
     "bukgu": {
-      "pm25": 11.0,
-      "pm10": 16.0,
-      "cai": 46,
+      "pm25": 9.0,
+      "pm10": 19.0,
+      "cai": 61,
       "station": "농소동",
-      "measured_at": "2026-12-11 19:00"
+      "measured_at": "2026-12-12 19:00"
     },
     "ulju": {
-      "pm25": 10.0,
-      "pm10": 16.0,
-      "cai": 50,
+      "pm25": 27.0,
+      "pm10": 28.0,
+      "cai": 69,
       "station": "삼남읍",
-      "measured_at": "2026-12-11 19:00"
+      "measured_at": "2026-12-12 19:00"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 517.6,
-      "trade_count": 313,
-      "sampled": 313,
+      "avg_price_per_sqm": 517.4,
+      "trade_count": 316,
+      "sampled": 316,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 554.2,
-      "trade_count": 555,
-      "sampled": 555,
+      "avg_price_per_sqm": 552.7,
+      "trade_count": 566,
+      "sampled": 566,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 322.5,
-      "trade_count": 246,
-      "sampled": 246,
+      "avg_price_per_sqm": 321.7,
+      "trade_count": 248,
+      "sampled": 248,
       "period_months": [
         "202612",
         "202611",
@@ -32068,9 +32068,9 @@
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 378.6,
-      "trade_count": 443,
-      "sampled": 443,
+      "avg_price_per_sqm": 373.6,
+      "trade_count": 271,
+      "sampled": 271,
       "period_months": [
         "202612",
         "202611",
@@ -32092,7 +32092,7 @@
     "total_routes": 527,
     "total_stations": 3635,
     "city_code": "26",
-    "measured_at": "2026-12-11"
+    "measured_at": "2026-12-12"
   },
   "gold_price": {
     "clpr": null,
@@ -32110,11 +32110,11 @@
   },
   "ecos_macro": {
     "base_rate": 3.25,
-    "usd_krw": 1333.7,
-    "cny_krw": 199.92,
-    "bond_3yr": 3.693,
-    "bond_10yr": 3.86,
-    "measured_at": "20261201"
+    "usd_krw": 1324.7,
+    "cny_krw": 199.28,
+    "bond_3yr": 3.739,
+    "bond_10yr": 3.93,
+    "measured_at": "20261202"
   },
   "nkis_policy": {
     "저출산": [],
@@ -32278,32 +32278,27 @@
   "kicox_industry": {
     "op_rate_detail": {
       "label": "가동률 세부내역",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "op_by_industry": {
       "label": "업종별 가동률",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "prod_by_industry": {
       "label": "업종별 생산실적",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "export_by_industry": {
       "label": "업종별 수출실적",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "company_by_industry": {
       "label": "업종별 가동업체",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     }
   },
@@ -1715341,6 +1715336,6 @@
         }
       }
     },
-    "computed_at": "2026-12-11 19:49 KST"
+    "computed_at": "2026-12-12 19:57 KST"
   }
 }
