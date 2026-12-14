@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-13T17:58+09:00",
+  "_updated": "2026-12-14T18:18+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "4oyH_API_0704_1797152361032",
+      "trId": "Kpuh_API_0704_1797239974587",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-13T17:59+09:00",
+    "_updated": "2026-12-14T18:19+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,39 +32001,39 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 10.0,
-      "pm10": 14.0,
-      "cai": 52,
+      "pm25": 4.0,
+      "pm10": 11.0,
+      "cai": 59,
       "station": "성남동",
-      "measured_at": "2026-12-13 17:00"
+      "measured_at": "2026-12-14 18:00"
     },
     "namgu": {
-      "pm25": 14.0,
-      "pm10": 18.0,
-      "cai": 51,
+      "pm25": 6.0,
+      "pm10": 11.0,
+      "cai": 57,
       "station": "삼산동",
-      "measured_at": "2026-12-13 17:00"
+      "measured_at": "2026-12-14 18:00"
     },
     "donggu": {
-      "pm25": 6.0,
-      "pm10": 14.0,
-      "cai": 56,
+      "pm25": 7.0,
+      "pm10": 19.0,
+      "cai": 61,
       "station": "전하동",
-      "measured_at": "2026-12-13 17:00"
+      "measured_at": "2026-12-14 18:00"
     },
     "bukgu": {
-      "pm25": 14.0,
-      "pm10": 23.0,
-      "cai": 53,
+      "pm25": 5.0,
+      "pm10": 17.0,
+      "cai": null,
       "station": "농소동",
-      "measured_at": "2026-12-13 17:00"
+      "measured_at": "2026-12-14 18:00"
     },
     "ulju": {
-      "pm25": 26.0,
-      "pm10": 31.0,
-      "cai": 50,
+      "pm25": 6.0,
+      "pm10": 14.0,
+      "cai": 59,
       "station": "삼남읍",
-      "measured_at": "2026-12-13 17:00"
+      "measured_at": "2026-12-14 18:00"
     }
   },
   "apt_price": {
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 322.4,
-      "trade_count": 132,
-      "sampled": 132,
+      "avg_price_per_sqm": 321.7,
+      "trade_count": 248,
+      "sampled": 248,
       "period_months": [
         "202612",
         "202611",
@@ -32068,9 +32068,9 @@
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 378.6,
-      "trade_count": 443,
-      "sampled": 443,
+      "avg_price_per_sqm": 382.8,
+      "trade_count": 396,
+      "sampled": 396,
       "period_months": [
         "202612",
         "202611",
@@ -32090,9 +32090,9 @@
   },
   "bus_info": {
     "total_routes": 527,
-    "total_stations": 3635,
+    "total_stations": null,
     "city_code": "26",
-    "measured_at": "2026-12-13"
+    "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with u"
   },
   "gold_price": {
     "clpr": null,
@@ -32110,11 +32110,11 @@
   },
   "ecos_macro": {
     "base_rate": 3.25,
-    "usd_krw": 1326.1,
-    "cny_krw": 199.06,
-    "bond_3yr": 3.766,
-    "bond_10yr": 3.956,
-    "measured_at": "20261203"
+    "usd_krw": 1321.0,
+    "cny_krw": 198.33,
+    "bond_3yr": 3.741,
+    "bond_10yr": 3.929,
+    "measured_at": "20261204"
   },
   "nkis_policy": {
     "저출산": [],
@@ -32278,27 +32278,32 @@
   "kicox_industry": {
     "op_rate_detail": {
       "label": "가동률 세부내역",
-      "error": "code=04 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     },
     "op_by_industry": {
       "label": "업종별 가동률",
-      "error": "code=04 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     },
     "prod_by_industry": {
       "label": "업종별 생산실적",
-      "error": "code=04 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     },
     "export_by_industry": {
       "label": "업종별 수출실적",
-      "error": "code=04 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     },
     "company_by_industry": {
       "label": "업종별 가동업체",
-      "error": "code=04 ",
+      "period": "202609~202611",
+      "count": 0,
       "data": []
     }
   },
@@ -1715336,6 +1715341,6 @@
         }
       }
     },
-    "computed_at": "2026-12-13 18:02 KST"
+    "computed_at": "2026-12-14 18:24 KST"
   }
 }
