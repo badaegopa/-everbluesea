@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-26T09:51+09:00",
+  "_updated": "2026-12-27T09:19+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "Xa4h_API_0704_1798246317237",
+      "trId": "ZHRQ_API_0704_1798330792513",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-26T09:51+09:00",
+    "_updated": "2026-12-27T09:19+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,46 +32001,46 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 12.0,
-      "pm10": 17.0,
+      "pm25": 9.0,
+      "pm10": 10.0,
       "cai": 56,
       "station": "성남동",
-      "measured_at": "2026-12-26 09:00"
+      "measured_at": "2026-12-27 09:00"
     },
     "namgu": {
-      "pm25": 11.0,
-      "pm10": 14.0,
-      "cai": 57,
+      "pm25": 7.0,
+      "pm10": 9.0,
+      "cai": 56,
       "station": "삼산동",
-      "measured_at": "2026-12-26 09:00"
+      "measured_at": "2026-12-27 09:00"
     },
     "donggu": {
-      "pm25": 12.0,
-      "pm10": 19.0,
+      "pm25": 7.0,
+      "pm10": 11.0,
       "cai": 55,
       "station": "전하동",
-      "measured_at": "2026-12-26 09:00"
+      "measured_at": "2026-12-27 09:00"
     },
     "bukgu": {
-      "pm25": 16.0,
-      "pm10": 27.0,
-      "cai": 55,
+      "pm25": 11.0,
+      "pm10": 19.0,
+      "cai": 56,
       "station": "농소동",
-      "measured_at": "2026-12-26 09:00"
+      "measured_at": "2026-12-27 09:00"
     },
     "ulju": {
-      "pm25": 12.0,
-      "pm10": 13.0,
+      "pm25": 10.0,
+      "pm10": 12.0,
       "cai": 58,
       "station": "삼남읍",
-      "measured_at": "2026-12-26 09:00"
+      "measured_at": "2026-12-27 09:00"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 506.0,
-      "trade_count": 358,
-      "sampled": 358,
+      "avg_price_per_sqm": 506.7,
+      "trade_count": 357,
+      "sampled": 357,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 557.5,
-      "trade_count": 644,
-      "sampled": 644,
+      "avg_price_per_sqm": 553.9,
+      "trade_count": 330,
+      "sampled": 330,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 325.2,
-      "trade_count": 172,
-      "sampled": 172,
+      "avg_price_per_sqm": 323.4,
+      "trade_count": 288,
+      "sampled": 288,
       "period_months": [
         "202612",
         "202611",
@@ -32078,9 +32078,9 @@
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 337.0,
-      "trade_count": 431,
-      "sampled": 431,
+      "avg_price_per_sqm": 338.3,
+      "trade_count": 328,
+      "sampled": 328,
       "period_months": [
         "202612",
         "202611",
@@ -32092,7 +32092,7 @@
     "total_routes": null,
     "total_stations": null,
     "city_code": "26",
-    "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with u"
+    "error": "99 가용한 세션이 존재하지 않습니다. (30/30)"
   },
   "gold_price": {
     "clpr": null,
@@ -32110,11 +32110,11 @@
   },
   "ecos_macro": {
     "base_rate": 3.25,
-    "usd_krw": 1335.7,
-    "cny_krw": 199.48,
-    "bond_3yr": 3.475,
-    "bond_10yr": 3.573,
-    "measured_at": "20261216"
+    "usd_krw": 1350.8,
+    "cny_krw": 200.82,
+    "bond_3yr": 3.51,
+    "bond_10yr": 3.645,
+    "measured_at": "20261217"
   },
   "nkis_policy": {
     "저출산": [],
@@ -1715341,6 +1715341,6 @@
         }
       }
     },
-    "computed_at": "2026-12-26 09:55 KST"
+    "computed_at": "2026-12-27 09:23 KST"
   }
 }
