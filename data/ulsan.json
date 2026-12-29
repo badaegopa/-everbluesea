@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-28T09:32+09:00",
+  "_updated": "2026-12-29T12:27+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "tuHa_API_0704_1798417973599",
+      "trId": "9Hyj_API_0704_1798514860797",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-28T09:32+09:00",
+    "_updated": "2026-12-29T12:27+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,46 +32001,46 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 16.0,
-      "pm10": 38.0,
-      "cai": 71,
+      "pm25": 12.0,
+      "pm10": 20.0,
+      "cai": 58,
       "station": "성남동",
-      "measured_at": "2026-12-28 09:00"
+      "measured_at": "2026-12-29 12:00"
     },
     "namgu": {
-      "pm25": 18.0,
-      "pm10": 38.0,
-      "cai": 85,
+      "pm25": 15.0,
+      "pm10": 24.0,
+      "cai": 64,
       "station": "삼산동",
-      "measured_at": "2026-12-28 09:00"
+      "measured_at": "2026-12-29 12:00"
     },
     "donggu": {
-      "pm25": 22.0,
-      "pm10": 42.0,
-      "cai": 71,
+      "pm25": 13.0,
+      "pm10": 29.0,
+      "cai": 57,
       "station": "전하동",
-      "measured_at": "2026-12-28 09:00"
+      "measured_at": "2026-12-29 12:00"
     },
     "bukgu": {
-      "pm25": 18.0,
-      "pm10": 43.0,
-      "cai": 63,
+      "pm25": 14.0,
+      "pm10": 28.0,
+      "cai": 66,
       "station": "농소동",
-      "measured_at": "2026-12-28 09:00"
+      "measured_at": "2026-12-29 12:00"
     },
     "ulju": {
-      "pm25": 19.0,
-      "pm10": 21.0,
-      "cai": 54,
+      "pm25": 18.0,
+      "pm10": 20.0,
+      "cai": 61,
       "station": "삼남읍",
-      "measured_at": "2026-12-28 09:00"
+      "measured_at": "2026-12-29 12:00"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 506.7,
-      "trade_count": 357,
-      "sampled": 357,
+      "avg_price_per_sqm": 502.0,
+      "trade_count": 364,
+      "sampled": 364,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 557.8,
-      "trade_count": 643,
-      "sampled": 643,
+      "avg_price_per_sqm": 546.7,
+      "trade_count": 341,
+      "sampled": 341,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 330.8,
-      "trade_count": 176,
-      "sampled": 176,
+      "avg_price_per_sqm": 326.8,
+      "trade_count": 295,
+      "sampled": 295,
       "period_months": [
         "202612",
         "202611",
@@ -32068,9 +32068,9 @@
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 376.6,
-      "trade_count": 530,
-      "sampled": 530,
+      "avg_price_per_sqm": 372.6,
+      "trade_count": 312,
+      "sampled": 312,
       "period_months": [
         "202612",
         "202611",
@@ -32078,9 +32078,9 @@
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 346.6,
-      "trade_count": 265,
-      "sampled": 265,
+      "avg_price_per_sqm": 338.4,
+      "trade_count": 449,
+      "sampled": 449,
       "period_months": [
         "202612",
         "202611",
@@ -32090,9 +32090,9 @@
   },
   "bus_info": {
     "total_routes": 527,
-    "total_stations": null,
+    "total_stations": 3635,
     "city_code": "26",
-    "error": "99 가용한 세션이 존재하지 않습니다. (30/30)"
+    "measured_at": "2026-12-29"
   },
   "gold_price": {
     "clpr": null,
@@ -32110,11 +32110,11 @@
   },
   "ecos_macro": {
     "base_rate": 3.25,
-    "usd_krw": 1349.9,
-    "cny_krw": 200.75,
-    "bond_3yr": 3.543,
-    "bond_10yr": 3.677,
-    "measured_at": "20261218"
+    "usd_krw": 1340.9,
+    "cny_krw": 200.28,
+    "bond_3yr": 3.528,
+    "bond_10yr": 3.671,
+    "measured_at": "20261221"
   },
   "nkis_policy": {
     "저출산": [],
@@ -1715341,6 +1715341,6 @@
         }
       }
     },
-    "computed_at": "2026-12-28 09:36 KST"
+    "computed_at": "2026-12-29 12:31 KST"
   }
 }
