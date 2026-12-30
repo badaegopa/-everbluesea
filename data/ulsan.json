@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-29T12:27+09:00",
+  "_updated": "2026-12-30T10:45+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "9Hyj_API_0704_1798514860797",
+      "trId": "L5ic_API_0704_1798595149157",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-29T12:27+09:00",
+    "_updated": "2026-12-30T10:45+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,46 +32001,46 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": 12.0,
-      "pm10": 20.0,
-      "cai": 58,
+      "pm25": null,
+      "pm10": null,
+      "cai": null,
       "station": "성남동",
-      "measured_at": "2026-12-29 12:00"
+      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
     },
     "namgu": {
-      "pm25": 15.0,
-      "pm10": 24.0,
-      "cai": 64,
+      "pm25": null,
+      "pm10": null,
+      "cai": null,
       "station": "삼산동",
-      "measured_at": "2026-12-29 12:00"
+      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
     },
     "donggu": {
-      "pm25": 13.0,
-      "pm10": 29.0,
-      "cai": 57,
+      "pm25": null,
+      "pm10": null,
+      "cai": null,
       "station": "전하동",
-      "measured_at": "2026-12-29 12:00"
+      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
     },
     "bukgu": {
-      "pm25": 14.0,
-      "pm10": 28.0,
-      "cai": 66,
+      "pm25": null,
+      "pm10": null,
+      "cai": null,
       "station": "농소동",
-      "measured_at": "2026-12-29 12:00"
+      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
     },
     "ulju": {
-      "pm25": 18.0,
-      "pm10": 20.0,
-      "cai": 61,
+      "pm25": null,
+      "pm10": null,
+      "cai": null,
       "station": "삼남읍",
-      "measured_at": "2026-12-29 12:00"
+      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 502.0,
-      "trade_count": 364,
-      "sampled": 364,
+      "avg_price_per_sqm": 502.9,
+      "trade_count": 366,
+      "sampled": 366,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 546.7,
-      "trade_count": 341,
-      "sampled": 341,
+      "avg_price_per_sqm": 553.4,
+      "trade_count": 668,
+      "sampled": 668,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 326.8,
-      "trade_count": 295,
-      "sampled": 295,
+      "avg_price_per_sqm": 330.6,
+      "trade_count": 184,
+      "sampled": 184,
       "period_months": [
         "202612",
         "202611",
@@ -32068,9 +32068,9 @@
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 372.6,
-      "trade_count": 312,
-      "sampled": 312,
+      "avg_price_per_sqm": 375.4,
+      "trade_count": 549,
+      "sampled": 549,
       "period_months": [
         "202612",
         "202611",
@@ -32078,9 +32078,9 @@
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 338.4,
-      "trade_count": 449,
-      "sampled": 449,
+      "avg_price_per_sqm": 347.3,
+      "trade_count": 289,
+      "sampled": 289,
       "period_months": [
         "202612",
         "202611",
@@ -32092,7 +32092,7 @@
     "total_routes": 527,
     "total_stations": 3635,
     "city_code": "26",
-    "measured_at": "2026-12-29"
+    "measured_at": "2026-12-30"
   },
   "gold_price": {
     "clpr": null,
@@ -32278,32 +32278,27 @@
   "kicox_industry": {
     "op_rate_detail": {
       "label": "가동률 세부내역",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "op_by_industry": {
       "label": "업종별 가동률",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "prod_by_industry": {
       "label": "업종별 생산실적",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "export_by_industry": {
       "label": "업종별 수출실적",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "code=04 ",
       "data": []
     },
     "company_by_industry": {
       "label": "업종별 가동업체",
-      "period": "202609~202611",
-      "count": 0,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
       "data": []
     }
   },
@@ -1715341,6 +1715336,6 @@
         }
       }
     },
-    "computed_at": "2026-12-29 12:31 KST"
+    "computed_at": "2026-12-30 10:50 KST"
   }
 }
