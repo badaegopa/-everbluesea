@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-30T10:45+09:00",
+  "_updated": "2026-12-31T10:29+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "L5ic_API_0704_1798595149157",
+      "trId": "4AB3_API_0704_1798680575107",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-30T10:45+09:00",
+    "_updated": "2026-12-31T10:29+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32038,9 +32038,9 @@
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 502.9,
-      "trade_count": 366,
-      "sampled": 366,
+      "avg_price_per_sqm": 502.2,
+      "trade_count": 369,
+      "sampled": 369,
       "period_months": [
         "202612",
         "202611",
@@ -32048,9 +32048,9 @@
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 553.4,
-      "trade_count": 668,
-      "sampled": 668,
+      "avg_price_per_sqm": 547.1,
+      "trade_count": 375,
+      "sampled": 375,
       "period_months": [
         "202612",
         "202611",
@@ -32058,9 +32058,9 @@
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 330.6,
-      "trade_count": 184,
-      "sampled": 184,
+      "avg_price_per_sqm": 326.4,
+      "trade_count": 303,
+      "sampled": 303,
       "period_months": [
         "202612",
         "202611",
@@ -32068,9 +32068,9 @@
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 375.4,
-      "trade_count": 549,
-      "sampled": 549,
+      "avg_price_per_sqm": 374.3,
+      "trade_count": 553,
+      "sampled": 553,
       "period_months": [
         "202612",
         "202611",
@@ -32078,9 +32078,9 @@
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 347.3,
-      "trade_count": 289,
-      "sampled": 289,
+      "avg_price_per_sqm": 338.3,
+      "trade_count": 328,
+      "sampled": 328,
       "period_months": [
         "202612",
         "202611",
@@ -32089,10 +32089,10 @@
     }
   },
   "bus_info": {
-    "total_routes": 527,
-    "total_stations": 3635,
+    "total_routes": 525,
+    "total_stations": null,
     "city_code": "26",
-    "measured_at": "2026-12-30"
+    "error": "99 가용한 세션이 존재하지 않습니다. (30/30)"
   },
   "gold_price": {
     "clpr": null,
@@ -1715336,6 +1715336,6 @@
         }
       }
     },
-    "computed_at": "2026-12-30 10:50 KST"
+    "computed_at": "2026-12-31 10:34 KST"
   }
 }
