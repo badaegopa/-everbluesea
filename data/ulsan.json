@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-12-31T10:29+09:00",
+  "_updated": "2027-01-01T10:46+09:00",
   "kosis": {
     "인구_구군별_인구": {
       "row_count": 45,
@@ -2263,7 +2263,7 @@
       "id": "API_0704",
       "errMsg": "Success",
       "errCd": 0,
-      "trId": "4AB3_API_0704_1798680575107",
+      "trId": "fu1i_API_0704_1798768007850",
       "features": [
         {
           "type": "Feature",
@@ -31891,7 +31891,7 @@
     "eta_count": 5
   },
   "redesign": {
-    "_updated": "2026-12-31T10:29+09:00",
+    "_updated": "2027-01-01T10:46+09:00",
     "_design": {
       "eta_inputs": {
         "①순이동률": "건수/인구×100(%)",
@@ -32001,98 +32001,98 @@
   },
   "air_quality": {
     "junggu": {
-      "pm25": null,
-      "pm10": null,
-      "cai": null,
+      "pm25": 8.0,
+      "pm10": 23.0,
+      "cai": 56,
       "station": "성남동",
-      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
+      "measured_at": "2027-01-01 10:00"
     },
     "namgu": {
-      "pm25": null,
-      "pm10": null,
-      "cai": null,
+      "pm25": 6.0,
+      "pm10": 25.0,
+      "cai": 56,
       "station": "삼산동",
-      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
+      "measured_at": "2027-01-01 10:00"
     },
     "donggu": {
-      "pm25": null,
-      "pm10": null,
-      "cai": null,
+      "pm25": 7.0,
+      "pm10": 38.0,
+      "cai": 54,
       "station": "전하동",
-      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
+      "measured_at": "2027-01-01 10:00"
     },
     "bukgu": {
-      "pm25": null,
-      "pm10": null,
-      "cai": null,
+      "pm25": 7.0,
+      "pm10": 35.0,
+      "cai": 56,
       "station": "농소동",
-      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
+      "measured_at": "2027-01-01 10:00"
     },
     "ulju": {
-      "pm25": null,
-      "pm10": null,
-      "cai": null,
+      "pm25": 7.0,
+      "pm10": 29.0,
+      "cai": 57,
       "station": "삼남읍",
-      "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Read timed out. (read timeo"
+      "measured_at": "2027-01-01 10:00"
     }
   },
   "apt_price": {
     "junggu": {
-      "avg_price_per_sqm": 502.2,
-      "trade_count": 369,
-      "sampled": 369,
+      "avg_price_per_sqm": 474.0,
+      "trade_count": 210,
+      "sampled": 210,
       "period_months": [
+        "202701",
         "202612",
-        "202611",
-        "202610"
+        "202611"
       ]
     },
     "namgu": {
-      "avg_price_per_sqm": 547.1,
-      "trade_count": 375,
-      "sampled": 375,
+      "avg_price_per_sqm": 545.4,
+      "trade_count": 381,
+      "sampled": 381,
       "period_months": [
+        "202701",
         "202612",
-        "202611",
-        "202610"
+        "202611"
       ]
     },
     "donggu": {
-      "avg_price_per_sqm": 326.4,
-      "trade_count": 303,
-      "sampled": 303,
+      "avg_price_per_sqm": 342.5,
+      "trade_count": 79,
+      "sampled": 79,
       "period_months": [
+        "202701",
         "202612",
-        "202611",
-        "202610"
+        "202611"
       ]
     },
     "bukgu": {
-      "avg_price_per_sqm": 374.3,
-      "trade_count": 553,
-      "sampled": 553,
+      "avg_price_per_sqm": 369.9,
+      "trade_count": 325,
+      "sampled": 325,
       "period_months": [
+        "202701",
         "202612",
-        "202611",
-        "202610"
+        "202611"
       ]
     },
     "ulju": {
-      "avg_price_per_sqm": 338.3,
-      "trade_count": 328,
-      "sampled": 328,
+      "avg_price_per_sqm": 348.6,
+      "trade_count": 296,
+      "sampled": 296,
       "period_months": [
+        "202701",
         "202612",
-        "202611",
-        "202610"
+        "202611"
       ]
     }
   },
   "bus_info": {
-    "total_routes": 525,
+    "total_routes": null,
     "total_stations": null,
     "city_code": "26",
-    "error": "99 가용한 세션이 존재하지 않습니다. (30/30)"
+    "error": "HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with u"
   },
   "gold_price": {
     "clpr": null,
@@ -32110,11 +32110,11 @@
   },
   "ecos_macro": {
     "base_rate": 3.25,
-    "usd_krw": 1340.9,
-    "cny_krw": 200.28,
-    "bond_3yr": 3.528,
-    "bond_10yr": 3.671,
-    "measured_at": "20261221"
+    "usd_krw": 1337.2,
+    "cny_krw": 198.81,
+    "bond_3yr": 3.475,
+    "bond_10yr": 3.651,
+    "measured_at": "20261222"
   },
   "nkis_policy": {
     "저출산": [],
@@ -1715336,6 +1715336,6 @@
         }
       }
     },
-    "computed_at": "2026-12-31 10:34 KST"
+    "computed_at": "2027-01-01 10:51 KST"
   }
 }
